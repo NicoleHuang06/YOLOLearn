@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Conda / virtual environments
+.venv/
+venv/
+env/
+
+# YOLO outputs
+runs/
+outputs/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Datasets
+datasets/raw_videos/
+datasets/raw_images/
+datasets/extracted_frames/
+datasets/labelimg_workspace/
+datasets/my_dataset/images/
+datasets/my_dataset/labels/
+datasets/my_dataset/dataset_manifest.csv
+datasets/**/*.cache
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db

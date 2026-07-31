@@ -1,0 +1,55 @@
+{
+  "total_images": 127,
+  "splits": {
+    "train": {
+      "images": 108,
+      "boxes": 596,
+      "classes": {
+        "cup": 107,
+        "laptop": 109,
+        "mouse": 116,
+        "charger": 132,
+        "earbuds_case": 91,
+        "power_strip": 41
+      }
+    },
+    "val": {
+      "images": 19,
+      "boxes": 125,
+      "classes": {
+        "cup": 18,
+        "laptop": 19,
+        "mouse": 18,
+        "charger": 34,
+        "earbuds_case": 18,
+        "power_strip": 18
+      }
+    }
+  },
+  "sessions": {
+    "session_01": 27,
+    "session_02": 27,
+    "session_03": 27,
+    "session_04": 27,
+    "session_05": 12,
+    "session_06": 7
+  },
+  "class_names": {
+    "0": "cup",
+    "1": "laptop",
+    "2": "mouse",
+    "3": "charger",
+    "4": "earbuds_case",
+    "5": "power_strip"
+  },
+  "train_sessions": [
+    "session_01",
+    "session_02",
+    "session_03",
+    "session_04"
+  ],
+  "val_sessions": [
+    "session_05",
+    "session_06"
+  ]
+}

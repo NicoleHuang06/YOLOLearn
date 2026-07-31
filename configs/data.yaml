@@ -1,0 +1,12 @@
+path: datasets/my_dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: cup
+  1: laptop
+  2: mouse
+  3: charger
+  4: earbuds_case
+  5: power_strip

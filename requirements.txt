@@ -1,0 +1,12 @@
+# Core training and inference
+ultralytics>=8.3.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image/video processing
+opencv-python>=4.8.0
+
+# Annotation tool used in the workflow
+labelImg>=1.8.6
+PyQt5>=5.15.0
+lxml>=4.9.0
